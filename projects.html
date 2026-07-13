@@ -5,37 +5,37 @@
 
 <meta charset="UTF-8">
 
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Projects | John Doe</title>
 
 <meta name="description"
 content="Browse software development projects by John Doe.">
 
-<link rel="stylesheet"
-href="css/style.css">
+<link rel="stylesheet" href="css/style.css">
 
 </head>
-<script src="js/script.js"></script>
+
 <body>
 
 <a class="skip-link" href="#main-content">Skip to Content</a>
 
 <header>
 
-<h1>Projects</h1>
-
 <nav aria-label="Primary Navigation">
 
-<ul>
+<h1>Projects</h1>
 
+<ul>
 <li><a href="index.html">Home</a></li>
 <li><a href="about.html">About</a></li>
 <li><a href="projects.html" aria-current="page">Projects</a></li>
 <li><a href="contact.html">Contact</a></li>
-
 </ul>
+
+<button id="themeBtn" aria-label="Toggle Dark Mode">
+🌙
+</button>
 
 </nav>
 
@@ -47,35 +47,69 @@ href="css/style.css">
 
 <h2>Recent Work</h2>
 
-<article>
+<div class="grid-layout">
+
+<article class="card">
 
 <h3>Portfolio Website</h3>
 
 <p>
-Responsive portfolio using semantic HTML and CSS.
+A fully responsive portfolio website built with semantic HTML5, CSS3, Flexbox, CSS Grid, and JavaScript.
 </p>
 
 </article>
 
-<article>
+<article class="card">
 
 <h3>Weather App</h3>
 
 <p>
-JavaScript weather application using APIs.
+A JavaScript weather application that fetches real-time weather data using a public API and displays forecasts.
 </p>
 
 </article>
 
-<article>
+<article class="card">
 
 <h3>Task Manager</h3>
 
 <p>
-Python based task management system.
+A Python-based task management system with features for creating, updating, and tracking daily tasks.
 </p>
 
 </article>
+
+<article class="card">
+
+<h3>Student Management System</h3>
+
+<p>
+A Java application for managing student records using object-oriented programming concepts and file handling.
+</p>
+
+</article>
+
+<article class="card">
+
+<h3>Password Manager</h3>
+
+<p>
+A desktop application developed in Python to securely store and manage user passwords with a graphical interface.
+</p>
+
+</article>
+
+<article class="card">
+
+<h3>Personal Portfolio</h3>
+
+<p>
+A modern, accessible portfolio featuring dark mode, responsive layouts, CSS Grid, Flexbox, and JavaScript enhancements.
+</p>
+
+</article>
+
+</div>
 
 </section>
 
@@ -86,6 +120,8 @@ Python based task management system.
 <p>&copy; 2026 John Doe</p>
 
 </footer>
+
+<script src="js/script.js"></script>
 
 </body>
 

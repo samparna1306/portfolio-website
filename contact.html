@@ -1,42 +1,41 @@
 <!DOCTYPE html>
-
 <html lang="en">
 
 <head>
 
 <meta charset="UTF-8">
 
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Contact | John Doe</title>
 
 <meta name="description"
 content="Contact John Doe through the accessible contact form.">
 
-<link rel="stylesheet"
-href="css/style.css">
+<link rel="stylesheet" href="css/style.css">
 
 </head>
-<script src="js/script.js"></script>
+
 <body>
 
 <a class="skip-link" href="#main-content">Skip to Content</a>
 
 <header>
 
-<h1>Contact</h1>
-
 <nav aria-label="Primary Navigation">
 
-<ul>
+<h1>Contact</h1>
 
+<ul>
 <li><a href="index.html">Home</a></li>
 <li><a href="about.html">About</a></li>
 <li><a href="projects.html">Projects</a></li>
 <li><a href="contact.html" aria-current="page">Contact</a></li>
-
 </ul>
+
+<button id="themeBtn" aria-label="Toggle Dark Mode">
+🌙
+</button>
 
 </nav>
 
@@ -44,7 +43,7 @@ href="css/style.css">
 
 <main id="main-content">
 
-<section aria-labelledby="contact-heading">
+<section class="card" aria-labelledby="contact-heading">
 
 <h2 id="contact-heading">
 Contact Form
@@ -100,8 +99,7 @@ id="message"
 name="message"
 rows="6"
 required
-aria-required="true">
-</textarea>
+aria-required="true"></textarea>
 
 </div>
 
@@ -120,6 +118,8 @@ Send Message
 <p>&copy; 2026 John Doe</p>
 
 </footer>
+
+<script src="js/script.js"></script>
 
 </body>
 

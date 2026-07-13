@@ -1,52 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>John Doe | Portfolio</title>
-    <meta name="description"
-        content="Official portfolio of John Doe showcasing projects, skills and contact information.">
-    <meta name="keywords"
-        content="portfolio, web developer, html, css, javascript">
-    <meta name="author" content="John Doe">
-    <meta property="og:title" content="John Doe Portfolio">
-    <meta property="og:description" content="Developer Portfolio">
-    <meta property="og:type" content="website">
-    <link rel="stylesheet" href="css/style.css">
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>John Doe | Portfolio</title>
+
+<meta name="description"
+content="Official portfolio of John Doe showcasing projects, skills and contact information.">
+
+<meta name="keywords"
+content="portfolio, web developer, html, css, javascript">
+
+<meta name="author" content="John Doe">
+
+<meta property="og:title" content="John Doe Portfolio">
+<meta property="og:description" content="Developer Portfolio">
+<meta property="og:type" content="website">
+
+<link rel="stylesheet" href="css/style.css">
+
 </head>
-<script src="js/script.js"></script>
+
 <body>
+
 <a class="skip-link" href="#main-content">Skip to Content</a>
-<header role="banner">
-    <h1>John Doe</h1>
-    <nav aria-label="Primary Navigation">
-        <ul>
-            <li><a href="index.html" aria-current="page">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-</header>
-<main id="main-content">
-<section aria-labelledby="hero-heading">
-<h2 id="hero-heading">Welcome</h2>
-<p>
-Front-End Developer creating accessible and responsive websites.
-</p>
-</section>
-<section aria-labelledby="skills">
-<h2 id="skills">Skills</h2>
+
+<header>
+
+<nav aria-label="Primary Navigation">
+
+<h1>John Doe</h1>
+
 <ul>
-<li>HTML5</li>
-<li>CSS3</li>
-<li>JavaScript</li>
-<li>Python</li>
+<li><a href="index.html" aria-current="page">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
 </ul>
+
+<button id="themeBtn" aria-label="Toggle Dark Mode">
+🌙
+</button>
+
+</nav>
+
+</header>
+
+<main id="main-content">
+
+<!-- Hero Section -->
+
+<section class="flex-layout">
+
+<div>
+
+<h2>Welcome</h2>
+
+<p>
+Front-End Developer creating accessible, responsive, and user-friendly websites using modern web technologies.
+</p>
+
+<br>
+
+<a href="projects.html">
+<button>View My Projects</button>
+</a>
+
+</div>
+
+<div>
+
+<img src="https://via.placeholder.com/350x250"
+alt="Developer working on a computer">
+
+</div>
+
 </section>
+
+<!-- Skills Section -->
+
+<section>
+
+<h2>Skills</h2>
+
+<div class="grid-layout">
+
+<div class="card">
+<h3>HTML5</h3>
+<p>Semantic and accessible web development.</p>
+</div>
+
+<div class="card">
+<h3>CSS3</h3>
+<p>Responsive layouts using Grid and Flexbox.</p>
+</div>
+
+<div class="card">
+<h3>JavaScript</h3>
+<p>Interactive and dynamic web applications.</p>
+</div>
+
+<div class="card">
+<h3>Python</h3>
+<p>Backend development and automation.</p>
+</div>
+
+</div>
+
+</section>
+
 </main>
+
 <footer>
+
 <p>&copy; 2026 John Doe</p>
+
 </footer>
+
+<script src="js/script.js"></script>
+
 </body>
+
 </html>
